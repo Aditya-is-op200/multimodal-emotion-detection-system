@@ -64,18 +64,14 @@ Video Data ──► Video Model (AU + Pose + Bi-LSTM) ────────�
 
 ## Team
 
-> _Fill in your group's details here._
+**Students (Batch 19):**
 
-| Name | Roll No. / ID | Contribution |
-|------|----------------|---------------|
-| Member 1 | — | Text pipeline (cleaning, labeling, TF-IDF, Logistic Regression) |
-| Member 2 | — | Audio pipeline (feature extraction, Random Forest) |
-| Member 3 | — | Video pipeline (AU/pose processing, Bi-LSTM) |
-| Member 4 | — | Fusion logic, evaluation, visualization, documentation |
-
-**Course / Subject:** _(fill in)_
-**Instructor:** _(fill in)_
-**Submission Date:** _(fill in)_
+| Name | Contribution |
+|------|---------------|
+| Aditya Singh, Ayushi Poddar | Text pipeline (cleaning, labeling, TF-IDF, Logistic Regression) |
+| Aditya Singh, Ayushi Poddar | Audio pipeline (feature extraction, Random Forest) |
+| Kishan Raj, Eashan Singh | Video pipeline (AU/pose processing, Bi-LSTM) |
+| Eashan Singh | Fusion logic, evaluation, visualization, documentation |
 
 ---
 
